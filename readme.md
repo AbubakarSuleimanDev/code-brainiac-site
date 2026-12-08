@@ -44,4 +44,4 @@ Responsive corporate website development, semantic page structure, visual storyt
 **Code Brainiac Tech Company**  
 *Building Intelligent Digital Solutions.*
 
-This repository represents the company's website and brand identity, separate from the personal portfolio of Abubakar Suleiman.
+This repository represents a software company's website and brand identity.
